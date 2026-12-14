@@ -1,0 +1,33 @@
+name: Refresh contribution skyline
+
+on:
+  schedule:
+    - cron: '23 17 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/skyline.mjs
+      - .github/workflows/skyline.yml
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Render the last 48 months
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/skyline.mjs
+      - name: Publish changes to the skyline
+        run: |
+          git add assets/skyline.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh contribution skyline'
+          git push

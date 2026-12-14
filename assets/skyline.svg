@@ -1,0 +1,372 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 402" width="1200" height="402" role="img" aria-labelledby="title">
+  <title id="title">JAN 2023 — DEC 2026 · 384 CONTRIBUTIONS · 114 ACTIVE DAYS · 6 BEST STREAK · DAYS · 13 PUBLIC REPOS · 31 FOLLOWERS</title>
+  <defs>
+    <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#4a91b2"/><stop offset="1" stop-color="#142941"/></linearGradient>
+    <linearGradient id="red" x2="0" y2="1"><stop stop-color="#ed495d"/><stop offset="1" stop-color="#381d34"/></linearGradient>
+    <linearGradient id="sweep"><stop stop-color="#82d5ff" stop-opacity="0"/><stop offset="1" stop-color="#82d5ff" stop-opacity=".15"/></linearGradient>
+    <pattern id="windows" width="6" height="7" patternUnits="userSpaceOnUse">
+      <path d="M2 3h3" stroke="#07111f" stroke-width="3" opacity=".7"/>
+    </pattern>
+    <clipPath id="plot"><rect x="46" y="165" width="1108" height="173"/></clipPath>
+  </defs>
+  <style>
+    text{font-family:ui-monospace,Consolas,'Liberation Mono',monospace}
+    @media (prefers-reduced-motion:no-preference){
+      .beacon{animation:blink 2.6s ease-in-out infinite alternate}
+      .scan{animation:scan 11s linear infinite}
+    }
+    @keyframes blink{to{opacity:.26}}
+    @keyframes scan{from{transform:translateX(0)}to{transform:translateX(1340px)}}
+  </style>
+  <rect width="1200" height="402" fill="#080e19"/>
+  <path d="M0 1h1200M0 401h1200" stroke="#25354a" />
+  <path d="M51 27h8l-8 19h-8zm14 0h8l-8 19h-8zm14 0h8l-8 19h-8z" fill="#ff3945"/>
+  <text x="103" y="44" fill="#f0f5ff" font-size="22" font-weight="bold" letter-spacing="2">CONTRIBUTION SKYLINE</text>
+  <text x="1152" y="44" text-anchor="end" font-size="18" fill="#aabbd3" letter-spacing="1">MONTHLY  /  JAN 2023 — DEC 2026</text>
+  <g transform="translate(48,0)">
+    <text y="106" fill="#ff4559" font-size="45" font-weight="bold">384</text>
+    <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">CONTRIBUTIONS</text>
+  </g>
+  <g transform="translate(278,0)">
+    <text y="106" fill="#edf2fc" font-size="45" font-weight="bold">114</text>
+    <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">ACTIVE DAYS</text>
+  </g>
+  <g transform="translate(508,0)">
+    <text y="106" fill="#edf2fc" font-size="45" font-weight="bold">6</text>
+    <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">BEST STREAK · DAYS</text>
+  </g>
+  <g transform="translate(738,0)">
+    <text y="106" fill="#edf2fc" font-size="45" font-weight="bold">13</text>
+    <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">PUBLIC REPOS</text>
+  </g>
+  <g transform="translate(968,0)">
+    <text y="106" fill="#edf2fc" font-size="45" font-weight="bold">31</text>
+    <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">FOLLOWERS</text>
+  </g>
+  <path d="M48 166h1104M48 222h1104M48 279h1104" stroke="#22334a" stroke-dasharray="4 6"/>
+  <path d="M48 337h1104" stroke="#4a5c77"/>
+  <g transform="translate(48,336)"><title>JAN 2023 · 2</title>
+    <g transform="translate(0,-30)">
+      <rect width="14" height="30" fill="url(#blue)"/>
+      <rect width="14" height="30" fill="url(#windows)"/>
+      <path d="M14 0l5-4v30l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V30" stroke="#89d9f7" opacity=".65"/>
+      
+    </g>
+    <path d="M0 8v9" stroke="#ff4559" stroke-width="2"/>
+    <text x="0" y="41" font-size="17" fill="#aabbd3">JAN 2023</text></g>
+  <g transform="translate(71,336)"><title>FEB 2023 · 21</title>
+    <g transform="translate(0,-71)">
+      <rect width="14" height="71" fill="url(#blue)"/>
+      <rect width="14" height="71" fill="url(#windows)"/>
+      <path d="M14 0l5-4v71l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V71" stroke="#89d9f7" opacity=".65"/>
+      
+    <path d="M7 -4V-17" stroke="#89d9f7"/>
+    <circle cx="7" cy="-17" r="2.6" class="beacon" fill="#89d9f7"/>
+    </g></g>
+  <g transform="translate(94,336)"><title>MAR 2023 · 2</title>
+    <g transform="translate(0,-30)">
+      <rect width="14" height="30" fill="url(#blue)"/>
+      <rect width="14" height="30" fill="url(#windows)"/>
+      <path d="M14 0l5-4v30l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V30" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(117,336)"><title>APR 2023 · 6</title>
+    <g transform="translate(0,-43)">
+      <rect width="14" height="43" fill="url(#blue)"/>
+      <rect width="14" height="43" fill="url(#windows)"/>
+      <path d="M14 0l5-4v43l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V43" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(140,336)"><title>MAY 2023 · 13</title>
+    <g transform="translate(0,-58)">
+      <rect width="14" height="58" fill="url(#blue)"/>
+      <rect width="14" height="58" fill="url(#windows)"/>
+      <path d="M14 0l5-4v58l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V58" stroke="#89d9f7" opacity=".65"/>
+      
+    <path d="M7 -4V-17" stroke="#89d9f7"/>
+    <circle cx="7" cy="-17" r="2.6" class="beacon" fill="#89d9f7"/>
+    </g></g>
+  <g transform="translate(163,336)"><title>JUN 2023 · 20</title>
+    <g transform="translate(0,-70)">
+      <rect width="14" height="70" fill="url(#blue)"/>
+      <rect width="14" height="70" fill="url(#windows)"/>
+      <path d="M14 0l5-4v70l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V70" stroke="#89d9f7" opacity=".65"/>
+      
+    <path d="M7 -4V-17" stroke="#89d9f7"/>
+    <circle cx="7" cy="-17" r="2.6" class="beacon" fill="#89d9f7"/>
+    </g></g>
+  <g transform="translate(186,336)"><title>JUL 2023 · 6</title>
+    <g transform="translate(0,-43)">
+      <rect width="14" height="43" fill="url(#blue)"/>
+      <rect width="14" height="43" fill="url(#windows)"/>
+      <path d="M14 0l5-4v43l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V43" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(209,336)"><title>AUG 2023 · 61</title>
+    <g transform="translate(0,-114)">
+      <rect width="14" height="114" fill="url(#red)"/>
+      <rect width="14" height="114" fill="url(#windows)"/>
+      <path d="M14 0l5-4v114l-5 4z" fill="#9a2f44"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#ff505a"/>
+      <path d="M0 0V114" stroke="#ff505a" opacity=".65"/>
+      
+    <path d="M7 -4V-17" stroke="#ff505a"/>
+    <circle cx="7" cy="-17" r="2.6" class="beacon" fill="#ff505a"/>
+    </g></g>
+  <g transform="translate(232,336)"><title>SEP 2023 · 98</title>
+    <g transform="translate(0,-141)">
+      <rect width="14" height="141" fill="url(#red)"/>
+      <rect width="14" height="141" fill="url(#windows)"/>
+      <path d="M14 0l5-4v141l-5 4z" fill="#9a2f44"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#ff505a"/>
+      <path d="M0 0V141" stroke="#ff505a" opacity=".65"/>
+      
+    <path d="M7 -4V-17" stroke="#ff505a"/>
+    <circle cx="7" cy="-17" r="2.6" class="beacon" fill="#ff505a"/>
+    </g></g>
+  <g transform="translate(255,336)"><title>OCT 2023 · 33</title>
+    <g transform="translate(0,-86)">
+      <rect width="14" height="86" fill="url(#red)"/>
+      <rect width="14" height="86" fill="url(#windows)"/>
+      <path d="M14 0l5-4v86l-5 4z" fill="#9a2f44"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#ff505a"/>
+      <path d="M0 0V86" stroke="#ff505a" opacity=".65"/>
+      
+    <path d="M7 -4V-17" stroke="#ff505a"/>
+    <circle cx="7" cy="-17" r="2.6" class="beacon" fill="#ff505a"/>
+    </g></g>
+  <g transform="translate(278,336)"><title>NOV 2023 · 1</title>
+    <g transform="translate(0,-24)">
+      <rect width="14" height="24" fill="url(#blue)"/>
+      <rect width="14" height="24" fill="url(#windows)"/>
+      <path d="M14 0l5-4v24l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V24" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(301,336)"><title>DEC 2023 · 4</title>
+    <g transform="translate(0,-37)">
+      <rect width="14" height="37" fill="url(#blue)"/>
+      <rect width="14" height="37" fill="url(#windows)"/>
+      <path d="M14 0l5-4v37l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V37" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(324,336)"><title>JAN 2024 · 2</title>
+    <g transform="translate(0,-30)">
+      <rect width="14" height="30" fill="url(#blue)"/>
+      <rect width="14" height="30" fill="url(#windows)"/>
+      <path d="M14 0l5-4v30l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V30" stroke="#89d9f7" opacity=".65"/>
+      
+    </g>
+    <path d="M0 8v9" stroke="#ff4559" stroke-width="2"/>
+    <text x="0" y="41" font-size="17" fill="#aabbd3">JAN 2024</text></g>
+  <g transform="translate(347,336)"><title>FEB 2024 · 7</title>
+    <g transform="translate(0,-46)">
+      <rect width="14" height="46" fill="url(#blue)"/>
+      <rect width="14" height="46" fill="url(#windows)"/>
+      <path d="M14 0l5-4v46l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V46" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(370,336)"><title>MAR 2024 · 9</title>
+    <g transform="translate(0,-50)">
+      <rect width="14" height="50" fill="url(#blue)"/>
+      <rect width="14" height="50" fill="url(#windows)"/>
+      <path d="M14 0l5-4v50l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V50" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(393,336)"><title>APR 2024 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(416,336)"><title>MAY 2024 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(439,336)"><title>JUN 2024 · 4</title>
+    <g transform="translate(0,-37)">
+      <rect width="14" height="37" fill="url(#blue)"/>
+      <rect width="14" height="37" fill="url(#windows)"/>
+      <path d="M14 0l5-4v37l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V37" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(462,336)"><title>JUL 2024 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(485,336)"><title>AUG 2024 · 9</title>
+    <g transform="translate(0,-50)">
+      <rect width="14" height="50" fill="url(#blue)"/>
+      <rect width="14" height="50" fill="url(#windows)"/>
+      <path d="M14 0l5-4v50l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V50" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(508,336)"><title>SEP 2024 · 1</title>
+    <g transform="translate(0,-24)">
+      <rect width="14" height="24" fill="url(#blue)"/>
+      <rect width="14" height="24" fill="url(#windows)"/>
+      <path d="M14 0l5-4v24l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V24" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(531,336)"><title>OCT 2024 · 46</title>
+    <g transform="translate(0,-100)">
+      <rect width="14" height="100" fill="url(#red)"/>
+      <rect width="14" height="100" fill="url(#windows)"/>
+      <path d="M14 0l5-4v100l-5 4z" fill="#9a2f44"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#ff505a"/>
+      <path d="M0 0V100" stroke="#ff505a" opacity=".65"/>
+      
+    <path d="M7 -4V-17" stroke="#ff505a"/>
+    <circle cx="7" cy="-17" r="2.6" class="beacon" fill="#ff505a"/>
+    </g></g>
+  <g transform="translate(554,336)"><title>NOV 2024 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(577,336)"><title>DEC 2024 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(600,336)"><title>JAN 2025 · 4</title>
+    <g transform="translate(0,-37)">
+      <rect width="14" height="37" fill="url(#blue)"/>
+      <rect width="14" height="37" fill="url(#windows)"/>
+      <path d="M14 0l5-4v37l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V37" stroke="#89d9f7" opacity=".65"/>
+      
+    </g>
+    <path d="M0 8v9" stroke="#ff4559" stroke-width="2"/>
+    <text x="0" y="41" font-size="17" fill="#aabbd3">JAN 2025</text></g>
+  <g transform="translate(623,336)"><title>FEB 2025 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(646,336)"><title>MAR 2025 · 1</title>
+    <g transform="translate(0,-24)">
+      <rect width="14" height="24" fill="url(#blue)"/>
+      <rect width="14" height="24" fill="url(#windows)"/>
+      <path d="M14 0l5-4v24l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V24" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(669,336)"><title>APR 2025 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(692,336)"><title>MAY 2025 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(715,336)"><title>JUN 2025 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(738,336)"><title>JUL 2025 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(761,336)"><title>AUG 2025 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(784,336)"><title>SEP 2025 · 1</title>
+    <g transform="translate(0,-24)">
+      <rect width="14" height="24" fill="url(#blue)"/>
+      <rect width="14" height="24" fill="url(#windows)"/>
+      <path d="M14 0l5-4v24l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V24" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(807,336)"><title>OCT 2025 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(830,336)"><title>NOV 2025 · 2</title>
+    <g transform="translate(0,-30)">
+      <rect width="14" height="30" fill="url(#blue)"/>
+      <rect width="14" height="30" fill="url(#windows)"/>
+      <path d="M14 0l5-4v30l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V30" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(853,336)"><title>DEC 2025 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(876,336)"><title>JAN 2026 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/>
+    <path d="M0 8v9" stroke="#ff4559" stroke-width="2"/>
+    <text x="0" y="41" font-size="17" fill="#aabbd3">JAN 2026</text></g>
+  <g transform="translate(899,336)"><title>FEB 2026 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(922,336)"><title>MAR 2026 · 1</title>
+    <g transform="translate(0,-24)">
+      <rect width="14" height="24" fill="url(#blue)"/>
+      <rect width="14" height="24" fill="url(#windows)"/>
+      <path d="M14 0l5-4v24l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V24" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(945,336)"><title>APR 2026 · 1</title>
+    <g transform="translate(0,-24)">
+      <rect width="14" height="24" fill="url(#blue)"/>
+      <rect width="14" height="24" fill="url(#windows)"/>
+      <path d="M14 0l5-4v24l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V24" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(968,336)"><title>MAY 2026 · 5</title>
+    <g transform="translate(0,-40)">
+      <rect width="14" height="40" fill="url(#blue)"/>
+      <rect width="14" height="40" fill="url(#windows)"/>
+      <path d="M14 0l5-4v40l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V40" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(991,336)"><title>JUN 2026 · 10</title>
+    <g transform="translate(0,-53)">
+      <rect width="14" height="53" fill="url(#blue)"/>
+      <rect width="14" height="53" fill="url(#windows)"/>
+      <path d="M14 0l5-4v53l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V53" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(1014,336)"><title>JUL 2026 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(1037,336)"><title>AUG 2026 · 9</title>
+    <g transform="translate(0,-50)">
+      <rect width="14" height="50" fill="url(#blue)"/>
+      <rect width="14" height="50" fill="url(#windows)"/>
+      <path d="M14 0l5-4v50l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V50" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(1060,336)"><title>SEP 2026 · 1</title>
+    <g transform="translate(0,-24)">
+      <rect width="14" height="24" fill="url(#blue)"/>
+      <rect width="14" height="24" fill="url(#windows)"/>
+      <path d="M14 0l5-4v24l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V24" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(1083,336)"><title>OCT 2026 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
+  <g transform="translate(1106,336)"><title>NOV 2026 · 3</title>
+    <g transform="translate(0,-34)">
+      <rect width="14" height="34" fill="url(#blue)"/>
+      <rect width="14" height="34" fill="url(#windows)"/>
+      <path d="M14 0l5-4v34l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V34" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g transform="translate(1129,336)"><title>DEC 2026 · 1</title>
+    <g transform="translate(0,-24)">
+      <rect width="14" height="24" fill="url(#blue)"/>
+      <rect width="14" height="24" fill="url(#windows)"/>
+      <path d="M14 0l5-4v24l-5 4z" fill="#244667"/>
+      <path d="M0 0l5-4h14l-5 4z" fill="#89d9f7"/>
+      <path d="M0 0V24" stroke="#89d9f7" opacity=".65"/>
+      
+    </g></g>
+  <g clip-path="url(#plot)">
+    <g class="scan">
+      <rect x="-160" y="165" width="155" height="172" fill="url(#sweep)"/>
+      <path d="M-5 165v172" stroke="#99e1fc" opacity=".65"/>
+    </g>
+  </g>
+</svg>
