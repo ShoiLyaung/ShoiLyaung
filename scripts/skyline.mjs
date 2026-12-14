@@ -79,11 +79,31 @@ function tower(n, i) {
     </g>` : '<path d="M0 0h19" stroke="#41516b" stroke-width="2"/>';
   const marker = i % 12 === 0 ? `
     <path d="M0 8v9" stroke="#ff4559" stroke-width="2"/>
-    <text x="0" y="41" font-size="17" fill="#aabbd3">${label(months[i])}</text>` : '';
+    <text class="tick" x="0" y="41" font-size="17" fill="#aabbd3">${label(months[i])}</text>` : '';
   return `<g transform="translate(${x},336)"><title>${label(months[i])} · ${n}</title>${building}${marker}</g>`;
 }
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 402" width="1200" height="402" role="img" aria-labelledby="title">
+const towers = values.map(tower).join('\n  ');
+function skyline(mobile) {
+  const height = mobile ? 744 : 402;
+  const stats = mobile ? `
+    <g fill="#edf2fc" font-size="78" font-weight="bold">
+      <text x="48" y="191" fill="#ff4559">${contributions}</text>
+      <text x="464" y="191">${activeDays}</text>
+      <text x="858" y="191">${longest}d</text>
+    </g>
+    <g fill="#b8c8dd" font-size="37">
+      <text x="48" y="249">CONTRIBUTIONS</text>
+      <text x="464" y="249">ACTIVE DAYS</text>
+      <text x="858" y="249">BEST STREAK</text>
+      <text x="48" y="695">${user.repositories.totalCount} PUBLIC REPOS</text>
+      <text x="1152" y="695" text-anchor="end">${user.followers.totalCount} FOLLOWERS</text>
+    </g>` : counters.map(([n, key], i) => `
+    <g transform="translate(${48 + i * 230},0)">
+      <text y="106" fill="${i ? '#edf2fc' : '#ff4559'}" font-size="45" font-weight="bold">${n}</text>
+      <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">${key}</text>
+    </g>`).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 ${height}" width="1200" height="${height}" role="img" aria-labelledby="title">
   <title id="title">${period} · ${counters.map(([value, key]) => value + ' ' + key).join(' · ')}</title>
   <defs>
     <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#4a91b2"/><stop offset="1" stop-color="#142941"/></linearGradient>
@@ -103,27 +123,31 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 402" widt
     @keyframes blink{to{opacity:.26}}
     @keyframes scan{from{transform:translateX(0)}to{transform:translateX(1340px)}}
   </style>
-  <rect width="1200" height="402" fill="#080e19"/>
-  <path d="M0 1h1200M0 401h1200" stroke="#25354a" />
-  <path d="M51 27h8l-8 19h-8zm14 0h8l-8 19h-8zm14 0h8l-8 19h-8z" fill="#ff3945"/>
-  <text x="103" y="44" fill="#f0f5ff" font-size="22" font-weight="bold" letter-spacing="2">CONTRIBUTION SKYLINE</text>
-  <text x="1152" y="44" text-anchor="end" font-size="18" fill="#aabbd3" letter-spacing="1">MONTHLY  /  ${period}</text>
-  ${counters.map(([n, key], i) => `<g transform="translate(${48 + i * 230},0)">
-    <text y="106" fill="${i ? '#edf2fc' : '#ff4559'}" font-size="45" font-weight="bold">${n}</text>
-    <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">${key}</text>
-  </g>`).join('\n  ')}
+  <rect width="1200" height="${height}" fill="#080e19"/>
+  <path d="M0 1h1200M0 ${height-1}h1200" stroke="#25354a"/>
+  <g transform="${mobile ? 'translate(-36 0) scale(1.85)' : 'scale(1)'}">
+    <path d="M51 27h8l-8 19h-8zm14 0h8l-8 19h-8zm14 0h8l-8 19h-8z" fill="#ff3945"/>
+    <text x="103" y="44" fill="#f0f5ff" font-size="22" font-weight="bold" letter-spacing="2">CONTRIBUTION SKYLINE</text>
+  </g>
+  <text x="1152" y="${mobile ? 80 : 44}" text-anchor="end" font-size="${mobile ? 35 : 18}" fill="#aabbd3" letter-spacing="1">${mobile ? period : 'MONTHLY  /  ' + period}</text>
+  ${stats}
+  ${mobile ? '<style>.tick{font-size:32px}</style>' : ''}
+  <g transform="${mobile ? 'translate(0 104) scale(1 1.3)' : 'scale(1)'}">
   <path d="M48 166h1104M48 222h1104M48 279h1104" stroke="#22334a" stroke-dasharray="4 6"/>
   <path d="M48 337h1104" stroke="#4a5c77"/>
-  ${values.map(tower).join('\n  ')}
+  ${towers}
   <g clip-path="url(#plot)">
     <g class="scan">
       <rect x="-160" y="165" width="155" height="172" fill="url(#sweep)"/>
       <path d="M-5 165v172" stroke="#99e1fc" opacity=".65"/>
     </g>
   </g>
+  </g>
 </svg>`;
+}
 
-await writeFile('assets/skyline.svg', svg + '\n');
+await writeFile('assets/skyline.svg', skyline(false) + '\n');
+await writeFile('assets/skyline-mobile.svg', skyline(true) + '\n');
 
 // A second view of the same data, with one square per day.
 const daily = days.slice(-365);

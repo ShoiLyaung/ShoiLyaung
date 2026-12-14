@@ -1,4 +1,9 @@
-<a href="https://shoilyaung.github.io/"><img width="100%" src="assets/cover.svg" alt="ShoiLyaung · Embodied AI Researcher and Developer. あなたは死なないわ。私が守るもの。 — 綾波レイ"></a>
+<p align="center"><a href="https://shoilyaung.github.io/">
+  <picture>
+    <source media="(max-width: 700px)" srcset="assets/cover-mobile.svg">
+    <img width="100%" src="assets/cover.svg" alt="ShoiLyaung · Embodied AI Researcher and Developer. あなたは死なないわ。私が守るもの。 — 綾波レイ">
+  </picture>
+</a></p>
 
 <p align="center">
   <a href="https://shoilyaung.github.io/"><img src="assets/website.svg" alt="Website" height="34"></a>
@@ -18,7 +23,12 @@
   <a href="https://github.com/ShoiLyaung/RenderMyCanvas"><img src="assets/render.svg" width="262" alt="RenderMyCanvas · Ray tracing and neural super-resolution in Vulkan."></a>
 </p>
 
-<a href="https://github.com/ShoiLyaung?tab=repositories"><img width="100%" src="assets/skyline.svg" alt="Monthly GitHub contributions over the past 48 months, active days, longest streak, public repositories and followers. Each building represents one month."></a>
+<p align="center"><a href="https://github.com/ShoiLyaung?tab=repositories">
+  <picture>
+    <source media="(max-width: 700px)" srcset="assets/skyline-mobile.svg">
+    <img width="100%" src="assets/skyline.svg" alt="Monthly GitHub contributions over the past 48 months, active days, longest streak, public repositories and followers. Each building represents one month.">
+  </picture>
+</a></p>
 
 <details>
   <summary><samp>CONTRIBUTION SNAKE &nbsp;/&nbsp; 365 DAYS</samp></summary>
@@ -29,4 +39,9 @@
   <em>I work on giving language a body. I wonder what it would mean for a mind to leave one.</em>
 </p>
 
-<a href="https://shoilyaung.github.io/#about"><img width="100%" src="assets/terminal.svg" alt="If consciousness wakes up on someone else’s mainframe, whose afterlife is it?"></a>
+<p align="center"><a href="https://shoilyaung.github.io/#about">
+  <picture>
+    <source media="(max-width: 700px)" srcset="assets/terminal-mobile.svg">
+    <img width="100%" src="assets/terminal.svg" alt="If consciousness wakes up on someone else’s mainframe, whose afterlife is it?">
+  </picture>
+</a></p>

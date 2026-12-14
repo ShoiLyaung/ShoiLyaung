@@ -19,30 +19,35 @@
     @keyframes scan{from{transform:translateX(0)}to{transform:translateX(1340px)}}
   </style>
   <rect width="1200" height="402" fill="#080e19"/>
-  <path d="M0 1h1200M0 401h1200" stroke="#25354a" />
-  <path d="M51 27h8l-8 19h-8zm14 0h8l-8 19h-8zm14 0h8l-8 19h-8z" fill="#ff3945"/>
-  <text x="103" y="44" fill="#f0f5ff" font-size="22" font-weight="bold" letter-spacing="2">CONTRIBUTION SKYLINE</text>
+  <path d="M0 1h1200M0 401h1200" stroke="#25354a"/>
+  <g transform="scale(1)">
+    <path d="M51 27h8l-8 19h-8zm14 0h8l-8 19h-8zm14 0h8l-8 19h-8z" fill="#ff3945"/>
+    <text x="103" y="44" fill="#f0f5ff" font-size="22" font-weight="bold" letter-spacing="2">CONTRIBUTION SKYLINE</text>
+  </g>
   <text x="1152" y="44" text-anchor="end" font-size="18" fill="#aabbd3" letter-spacing="1">MONTHLY  /  JAN 2023 — DEC 2026</text>
-  <g transform="translate(48,0)">
-    <text y="106" fill="#ff4559" font-size="45" font-weight="bold">384</text>
-    <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">CONTRIBUTIONS</text>
-  </g>
-  <g transform="translate(278,0)">
-    <text y="106" fill="#edf2fc" font-size="45" font-weight="bold">114</text>
-    <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">ACTIVE DAYS</text>
-  </g>
-  <g transform="translate(508,0)">
-    <text y="106" fill="#edf2fc" font-size="45" font-weight="bold">6</text>
-    <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">BEST STREAK · DAYS</text>
-  </g>
-  <g transform="translate(738,0)">
-    <text y="106" fill="#edf2fc" font-size="45" font-weight="bold">13</text>
-    <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">PUBLIC REPOS</text>
-  </g>
-  <g transform="translate(968,0)">
-    <text y="106" fill="#edf2fc" font-size="45" font-weight="bold">31</text>
-    <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">FOLLOWERS</text>
-  </g>
+  
+    <g transform="translate(48,0)">
+      <text y="106" fill="#ff4559" font-size="45" font-weight="bold">384</text>
+      <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">CONTRIBUTIONS</text>
+    </g>
+    <g transform="translate(278,0)">
+      <text y="106" fill="#edf2fc" font-size="45" font-weight="bold">114</text>
+      <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">ACTIVE DAYS</text>
+    </g>
+    <g transform="translate(508,0)">
+      <text y="106" fill="#edf2fc" font-size="45" font-weight="bold">6</text>
+      <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">BEST STREAK · DAYS</text>
+    </g>
+    <g transform="translate(738,0)">
+      <text y="106" fill="#edf2fc" font-size="45" font-weight="bold">13</text>
+      <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">PUBLIC REPOS</text>
+    </g>
+    <g transform="translate(968,0)">
+      <text y="106" fill="#edf2fc" font-size="45" font-weight="bold">31</text>
+      <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">FOLLOWERS</text>
+    </g>
+  
+  <g transform="scale(1)">
   <path d="M48 166h1104M48 222h1104M48 279h1104" stroke="#22334a" stroke-dasharray="4 6"/>
   <path d="M48 337h1104" stroke="#4a5c77"/>
   <g transform="translate(48,336)"><title>JAN 2023 · 2</title>
@@ -55,7 +60,7 @@
       
     </g>
     <path d="M0 8v9" stroke="#ff4559" stroke-width="2"/>
-    <text x="0" y="41" font-size="17" fill="#aabbd3">JAN 2023</text></g>
+    <text class="tick" x="0" y="41" font-size="17" fill="#aabbd3">JAN 2023</text></g>
   <g transform="translate(71,336)"><title>FEB 2023 · 21</title>
     <g transform="translate(0,-71)">
       <rect width="14" height="71" fill="url(#blue)"/>
@@ -177,7 +182,7 @@
       
     </g>
     <path d="M0 8v9" stroke="#ff4559" stroke-width="2"/>
-    <text x="0" y="41" font-size="17" fill="#aabbd3">JAN 2024</text></g>
+    <text class="tick" x="0" y="41" font-size="17" fill="#aabbd3">JAN 2024</text></g>
   <g transform="translate(347,336)"><title>FEB 2024 · 7</title>
     <g transform="translate(0,-46)">
       <rect width="14" height="46" fill="url(#blue)"/>
@@ -249,7 +254,7 @@
       
     </g>
     <path d="M0 8v9" stroke="#ff4559" stroke-width="2"/>
-    <text x="0" y="41" font-size="17" fill="#aabbd3">JAN 2025</text></g>
+    <text class="tick" x="0" y="41" font-size="17" fill="#aabbd3">JAN 2025</text></g>
   <g transform="translate(623,336)"><title>FEB 2025 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
   <g transform="translate(646,336)"><title>MAR 2025 · 1</title>
     <g transform="translate(0,-24)">
@@ -287,7 +292,7 @@
   <g transform="translate(853,336)"><title>DEC 2025 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
   <g transform="translate(876,336)"><title>JAN 2026 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/>
     <path d="M0 8v9" stroke="#ff4559" stroke-width="2"/>
-    <text x="0" y="41" font-size="17" fill="#aabbd3">JAN 2026</text></g>
+    <text class="tick" x="0" y="41" font-size="17" fill="#aabbd3">JAN 2026</text></g>
   <g transform="translate(899,336)"><title>FEB 2026 · 0</title><path d="M0 0h19" stroke="#41516b" stroke-width="2"/></g>
   <g transform="translate(922,336)"><title>MAR 2026 · 1</title>
     <g transform="translate(0,-24)">
@@ -368,5 +373,6 @@
       <rect x="-160" y="165" width="155" height="172" fill="url(#sweep)"/>
       <path d="M-5 165v172" stroke="#99e1fc" opacity=".65"/>
     </g>
+  </g>
   </g>
 </svg>
