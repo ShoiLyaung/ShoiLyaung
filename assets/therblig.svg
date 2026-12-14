@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="262" height="145" viewBox="0 0 524 290" role="img" aria-labelledby="t">
+  <title id="t">Therblig VLA · Can we trace a therblig to the weights of a VLA?</title>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" stroke="#273548" stroke-width="1.5" fill="none"/></pattern>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0a101b"/><stop offset=".85" stop-color="#0a101b" stop-opacity=".26"/></linearGradient>
+    <style>text{font-family:ui-monospace,Consolas,'Liberation Mono',monospace}</style>
+  </defs>
+  <path d="M1 1H523V265L499 289H1Z" stroke="#2b394c" stroke-width="2" fill="#0a101b"/>
+  <rect x="2" y="2" width="520" height="96" fill="url(#grid)"/>
+  <rect x="2" y="2" width="520" height="96" fill="url(#fade)"/>
+  <path d="M1 0h74l-5 5H1Z" fill="#ff3945"/>
+  <circle cx="40" cy="50" r="6" fill="#76cfef"/>
+  <text x="62" y="58" font-size="23" letter-spacing="2" fill="#c2cfdf">PYTHON</text>
+  <svg x="301" y="4" width="167" height="94" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 100" fill="none" stroke-linejoin="round">
+  <path d="M11 15V9h6m150 82h6v-6M34 86h110" stroke="#586879"/>
+  <g fill="#182535" stroke="#c1d0df" stroke-width="1.5">
+    <path d="M38 86v-5l8-5h26l8 5v5zm10-10V63l10-7 12 7v13Z"/>
+    <path d="M51 59 72 19l16 7-21 40Z"/>
+    <path d="m77 31 5-16 37 19 5 7-6 7h-6Z"/>
+    <circle cx="59" cy="63" r="10"/>
+    <circle cx="80" cy="23" r="10"/>
+    <circle cx="116" cy="41" r="7"/>
+    <path d="m121 45 9 10m-5 2-6 6 1 8m10-17 9 2 3 7m-19-4 10-8"/>
+  </g>
+  <g fill="#ff3945">
+    <circle cx="59" cy="63" r="4.5"/><circle cx="80" cy="23" r="4.5"/><circle cx="116" cy="41" r="3"/>
+    <path d="M127 75h10v10h-10z"/>
+  </g>
+  <path d="M94 14q38 1 48 30m-67-4 8-4 9 4" stroke="#ff525d" stroke-dasharray="3 3"/>
+</svg>
+  <path d="M473 60l23-23m-19 0h19v19" fill="none" stroke="#dae4f3" stroke-width="3"/>
+  <text x="31" y="149" font-weight="bold" font-size="39" letter-spacing="-1.4" fill="#f4f7ff">Therblig VLA</text>
+  <text x="32" y="205" font-size="26" fill="#c5d1e1">Can we trace a therblig<tspan x="32" dy="37">to the weights of a VLA?</tspan></text>
+</svg>

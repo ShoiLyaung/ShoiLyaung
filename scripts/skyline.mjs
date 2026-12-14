@@ -31,12 +31,14 @@ const { data, errors } = await response.json();
 if (!response.ok || errors) throw Error(errors?.[0]?.message || response.statusText);
 const user = data.user;
 
+const days = [];
 let contributions = 0, activeDays = 0, streak = 0, longest = 0;
 for (const year of years) {
   for (const week of user[`y${year}`].contributionCalendar.weeks) {
     for (const { date, contributionCount: count } of week.contributionDays) {
       const month = date.slice(0, 7);
       if (!date.startsWith(String(year)) || !totals.has(month)) continue;
+      days.push({ date, count });
       totals.set(month, totals.get(month) + count);
       contributions += count;
       if (count) activeDays++;
@@ -122,3 +124,69 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 402" widt
 </svg>`;
 
 await writeFile('assets/skyline.svg', svg + '\n');
+
+// A second view of the same data, with one square per day.
+const daily = days.slice(-365);
+const offset = new Date(daily[0].date).getUTCDay();
+const food = new Map();
+let total = 0;
+daily.forEach(({ date, count }, i) => {
+  const x = Math.floor((i + offset) / 7);
+  const y = (i + offset) % 7;
+  if (count) food.set(`${x},${y}`, { x, y, date, count });
+  total += count;
+});
+
+// Move through the weeks from left to right, collecting every active day.
+const route = [];
+let row = 3;
+for (let x = -8; x < 62; x++) {
+  route.push([x, row]);
+  const targets = [...food.values()].filter(cell => cell.x === x).map(cell => cell.y);
+  if (!targets.length && x % 5 === 3) targets.push(x % 2 ? 1 : 5);
+  if (row > 3) targets.reverse();
+  for (const target of targets) {
+    while (target !== row) {
+      row += Math.sign(target - row);
+      route.push([x, row]);
+    }
+  }
+}
+const percent = i => (100 * i / route.length).toFixed(3);
+const duration = route.length * 135;
+const frames = route.map(([x, y], i) =>
+  `${percent(i)}%{transform:translate(${x * 21}px,${y * 21}px)}`);
+const cells = [...food.values()].map(({ x, y, date, count }) => {
+  const hit = route.findIndex(([col, row]) => x === col && y === row);
+  return `<rect x="${x * 21}" y="${y * 21}" width="17" height="17" rx="3" fill="${count > 2 ? '#ff4a57' : '#c52d4b'}" style="animation-delay:${(hit - route.length) * 135}ms"><title>${date} · ${count}</title></rect>`;
+});
+const snake = ['#244e6b', '#356787', '#4784a8', '#5da6c9', '#83d5f1', '#e5f9ff']
+  .map((color, i) => `<rect width="17" height="17" rx="4" fill="${color}" style="animation-delay:${(5 - i) * 135}ms"/>`);
+const grid = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title">
+  <title id="title">${total} contributions over 365 days through ${daily.at(-1).date}</title>
+  <defs>
+    <pattern id="squares" width="21" height="21" patternUnits="userSpaceOnUse">
+      <rect width="17" height="17" rx="3" fill="#1a293f"/>
+    </pattern>
+    <clipPath id="grid"><rect width="1109" height="144"/></clipPath>
+  </defs>
+  <style>
+    text{font:21px ui-monospace,Consolas,'Liberation Mono',monospace;letter-spacing:1px}
+    .snake rect{transform:translateX(-200px)}
+    @media (prefers-reduced-motion:no-preference){
+      .snake rect{animation:walk ${duration}ms step-end infinite}
+      .days rect{animation:light ${duration}ms linear infinite}
+    }
+    @keyframes walk{${frames.join('\n')}}
+    @keyframes light{0%,7%{opacity:0}16%,99.9%{opacity:1}100%{opacity:0}}
+  </style>
+  <rect width="1200" height="260" fill="#080e19"/>
+  <text x="45" y="47" fill="#94def8">${daily[0].date} — ${daily.at(-1).date}</text>
+  <text x="1155" y="47" text-anchor="end" fill="#ecf1fb">${total} CONTRIBUTIONS</text>
+  <g transform="translate(45 77)" clip-path="url(#grid)">
+    <rect width="1109" height="144" fill="url(#squares)"/>
+    <g class="days">${cells.join('\n')}</g>
+    <g class="snake">${snake.join('\n')}</g>
+  </g>
+</svg>`;
+await writeFile('assets/snake.svg', grid + '\n');

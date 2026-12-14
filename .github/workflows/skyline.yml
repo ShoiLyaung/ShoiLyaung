@@ -19,15 +19,15 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Render the last 48 months
+      - name: Render the monthly skyline and daily calendar
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/skyline.mjs
       - name: Publish changes to the skyline
         run: |
-          git add assets/skyline.svg
+          git add assets/skyline.svg assets/snake.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh contribution skyline'
+          git commit -m 'Refresh contribution graphics'
           git push

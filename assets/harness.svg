@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="262" height="145" viewBox="0 0 524 290" role="img" aria-labelledby="t">
+  <title id="t">Policy Harness · Where does S2 reasoning give way to S1 control?</title>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" stroke="#273548" stroke-width="1.5" fill="none"/></pattern>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0a101b"/><stop offset=".85" stop-color="#0a101b" stop-opacity=".26"/></linearGradient>
+    <style>text{font-family:ui-monospace,Consolas,'Liberation Mono',monospace}</style>
+  </defs>
+  <path d="M1 1H523V265L499 289H1Z" stroke="#2b394c" stroke-width="2" fill="#0a101b"/>
+  <rect x="2" y="2" width="520" height="96" fill="url(#grid)"/>
+  <rect x="2" y="2" width="520" height="96" fill="url(#fade)"/>
+  <path d="M1 0h74l-5 5H1Z" fill="#ff3945"/>
+  <circle cx="40" cy="50" r="6" fill="#76cfef"/>
+  <text x="62" y="58" font-size="23" letter-spacing="2" fill="#c2cfdf">PYTHON</text>
+  <svg x="301" y="4" width="167" height="94" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 100" fill="none" stroke="#c1d0df" stroke-width="1.4">
+  <path stroke-width="1" stroke="#586879" d="M11 15V9h6m150 82h6v-6M15 50h154" stroke-dasharray="3 3"/>
+  <path d="M32 50h8l15-22h16l15 21m12 1 16-22h17l14 22h10M40 50l15 22h16l15-22m12 0 16 22h17l14-22"/>
+  <path stroke-width="1" stroke="#ff3945" d="M29 39V19l6-6h112l7 7v19m-120-6-5 6-5-6"/>
+  <g fill="#182535">
+    <circle cx="29" cy="50" r="5"/><circle cx="155" cy="50" r="5"/>
+    <path d="M55 21h15v14H55zm59 0h15v14h-15zM55 65h15v14H55zm59 0h15v14h-15Z"/>
+    <path d="m92 29 21 21-21 21-21-21Z" stroke="#ff3945"/>
+  </g>
+  <path fill="#ff3945" stroke="none" d="m92 38 12 12-12 12-12-12Z"/>
+</svg>
+  <path d="M473 60l23-23m-19 0h19v19" fill="none" stroke="#dae4f3" stroke-width="3"/>
+  <text x="31" y="149" font-weight="bold" font-size="39" letter-spacing="-1.4" fill="#f4f7ff">Policy Harness</text>
+  <text x="32" y="205" font-size="26" fill="#c5d1e1">Where does S2 reasoning<tspan x="32" dy="37">give way to S1 control?</tspan></text>
+</svg>

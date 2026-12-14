@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="262" height="145" viewBox="0 0 524 290" role="img" aria-labelledby="t">
+  <title id="t">RenderMyCanvas · Ray tracing and neural super-resolution in Vulkan.</title>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" stroke="#273548" stroke-width="1.5" fill="none"/></pattern>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0a101b"/><stop offset=".85" stop-color="#0a101b" stop-opacity=".26"/></linearGradient>
+    <style>text{font-family:ui-monospace,Consolas,'Liberation Mono',monospace}</style>
+  </defs>
+  <path d="M1 1H523V265L499 289H1Z" stroke="#2b394c" stroke-width="2" fill="#0a101b"/>
+  <rect x="2" y="2" width="520" height="96" fill="url(#grid)"/>
+  <rect x="2" y="2" width="520" height="96" fill="url(#fade)"/>
+  <path d="M1 0h74l-5 5H1Z" fill="#ff3945"/>
+  <circle cx="40" cy="50" r="6" fill="#ff5365"/>
+  <text x="62" y="58" font-size="23" letter-spacing="2" fill="#c2cfdf">C++ / VULKAN</text>
+  <svg x="301" y="4" width="167" height="94" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 100" stroke-linejoin="round" fill="none">
+  <path stroke="#586879" d="M11 15V9h6m150 82h6v-6M92 9v41L56 70m36-20 36 20m-95 2 118-44M33 28l118 44" stroke-dasharray="3 3"/>
+  <g stroke="#66768b" stroke-width=".8">
+    <path d="M68 77V36l36-20m-24 67V43l36-20m0 54V36L80 16m24 67V43L68 23"/>
+    <path d="m56 43 36 20 36-20M56 56l36 20 36-20"/>
+  </g>
+  <path fill="#ff3945" d="m92 31 17 10v19L92 70 75 60V41Z"/>
+  <path fill="#992336" d="M92 50v20l17-10V41Z"/>
+  <path fill="#ff8087" d="m92 31 17 10-17 9-17-9Z"/>
+  <path stroke="#c1d0df" stroke-width="1.5" d="M92 9 128 29v41L92 90 56 70V29Zm0 81V50l36-21M92 50 56 29"/>
+</svg>
+  <path d="M473 60l23-23m-19 0h19v19" fill="none" stroke="#dae4f3" stroke-width="3"/>
+  <text x="31" y="149" font-weight="bold" font-size="39" letter-spacing="-1.4" fill="#f4f7ff">RenderMyCanvas</text>
+  <text x="32" y="205" font-size="26" fill="#c5d1e1">Ray tracing and neural<tspan x="32" dy="37">super-resolution in Vulkan.</tspan></text>
+</svg>
