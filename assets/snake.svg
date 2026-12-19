@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title">
-  <title id="title">41 contributions over 365 days through 2026-12-18</title>
+  <title id="title">41 contributions over 365 days through 2026-12-19</title>
   <defs>
     <pattern id="squares" width="21" height="21" patternUnits="userSpaceOnUse">
       <rect width="17" height="17" rx="3" fill="#1a293f"/>
@@ -154,7 +154,7 @@
     @keyframes light{0%,7%{opacity:0}16%,99.9%{opacity:1}100%{opacity:0}}
   </style>
   <rect width="1200" height="260" fill="#080e19"/>
-  <text x="45" y="47" fill="#94def8">2025-12-19 — 2026-12-18</text>
+  <text x="45" y="47" fill="#94def8">2025-12-20 — 2026-12-19</text>
   <text x="1155" y="47" text-anchor="end" fill="#ecf1fb">41 CONTRIBUTIONS</text>
   <g transform="translate(45 77)" clip-path="url(#grid)">
     <rect width="1109" height="144" fill="url(#squares)"/>
