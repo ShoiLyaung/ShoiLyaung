@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 402" width="1200" height="402" role="img" aria-labelledby="title">
-  <title id="title">JAN 2023 — DEC 2026 · 396 CONTRIBUTIONS · 117 ACTIVE DAYS · 6 BEST STREAK · DAYS · 13 PUBLIC REPOS · 32 FOLLOWERS</title>
+  <title id="title">JAN 2023 — DEC 2026 · 396 CONTRIBUTIONS · 117 ACTIVE DAYS · 6 BEST STREAK · DAYS · 12 PUBLIC REPOS · 32 FOLLOWERS</title>
   <defs>
     <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#4a91b2"/><stop offset="1" stop-color="#142941"/></linearGradient>
     <linearGradient id="red" x2="0" y2="1"><stop stop-color="#ed495d"/><stop offset="1" stop-color="#381d34"/></linearGradient>
@@ -39,7 +39,7 @@
       <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">BEST STREAK · DAYS</text>
     </g>
     <g transform="translate(738,0)">
-      <text y="106" fill="#edf2fc" font-size="45" font-weight="bold">13</text>
+      <text y="106" fill="#edf2fc" font-size="45" font-weight="bold">12</text>
       <text y="136" font-size="17" fill="#aabbd3" letter-spacing=".6">PUBLIC REPOS</text>
     </g>
     <g transform="translate(968,0)">
